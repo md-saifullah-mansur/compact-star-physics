@@ -1,4 +1,4 @@
-# White dwarf models
+# White dwarfs and black hole orbits
 
 Select a notebook, then **Download raw file** to open it in Mathematica.
 
@@ -9,3 +9,7 @@ This model uses the Chandrasekhar equation of state with A/Z = 2. As the central
 ## [Slowly rotating white dwarfs in general relativity](Slow_Rotation_GR_White_Dwarf_Chandrasekhar.nb)
 
 The notebook uses the Chandrasekhar equation of state to calculate mass, radius and moment of inertia for 20 central densities. A separate 10-point helium sequence is plotted alongside an analytical mass–radius fit.
+
+## [Orbits around a Schwarzschild black hole](Schwarzschild/Schwarzschild_Black_Hole_Geodesics.nb)
+
+Five trajectories start at 20,000, 100 or 10 AU from a nonrotating black hole of 4.2 million solar masses. At 10 AU, the initial angular speed is 1.3, 0.7 or 1.4 times the circular value. The saved plots were calculated with SciPy. Evaluating the notebook regenerates them in Mathematica.
