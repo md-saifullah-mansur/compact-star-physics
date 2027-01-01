@@ -12,6 +12,6 @@ The notebook uses the Chandrasekhar equation of state to calculate mass, radius 
 
 ## [Static neutron star structure in general relativity](Neutron-Stars/Static_GR_Neutron_Star_Structure.nb)
 
-## [Orbits around a Schwarzschild black hole](Schwarzschild/Schwarzschild_Black_Hole_Geodesics.nb)
+## [Orbits around a Schwarzschild black hole](Black-Holes/Schwarzschild_Black_Hole_Geodesics.nb)
 
 Five trajectories start at 20,000, 100 or 10 AU from a nonrotating black hole of 4.2 million solar masses. At 10 AU, the initial angular speed is 1.3, 0.7 or 1.4 times the circular value. The saved plots were calculated with SciPy. Evaluating the notebook regenerates them in Mathematica.
